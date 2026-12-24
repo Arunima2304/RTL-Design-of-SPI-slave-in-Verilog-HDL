@@ -268,19 +268,20 @@ The following screenshots show the simulation and waveform observations for the 
 
 ### Mode 0 – CPOL = 0, CPHA = 0
 
-![SPI Mode 0 Simulation](https://private-user-images.githubusercontent.com/184912119/643735188-ff4f1ebe-33b2-4275-9907-e8ab79812ecc.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJnaXRodWIiLCJhdWQiOiJyYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5NSIsImV4cCI6MTc5ODA3NTU1MSwibmJmIjoxNzk4MDc1MjUxLCJwYXRoIjoiLzE4NDkxMjExOS82NDM3MzUxODgtZmY0ZjFlYmUtMzNiMi00Mjc1LTk5MDctZThhYjc5ODEyZWNjLnBuZyJ9)
+![SPI Mode 0 Simulation](<img width="1840" height="1012" alt="Screenshot 2026-08-31 235019" src="https://github.com/user-attachments/assets/ff4f1ebe-33b2-4275-9907-e8ab79812ecc" />)
 
 ### Mode 1 – CPOL = 0, CPHA = 1
 
-![SPI Mode 1 Simulation](https://private-user-images.githubusercontent.com/184912119/643736034-cd355293-ae4e-42e7-aace-1c3a49ef5738.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0eXAiOiJKV1QiLCJhdWQiOiJyYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5NSIsImV4cCI6MTc5ODA3NTU1MSwibmJmIjoxNzk4MDc1MjUxLCJwYXRoIjoiLzE4NDkxMjExOS82NDM3MzYwMzQtY2QzNTUyOTMtYWU0ZS00MmU3LWFhY2UtMWMzYTQ5ZWY1NzM4LnBuZyJ9)
+![SPI Mode 1 Simulation](<img width="1814" height="914" alt="image" src="https://github.com/user-attachments/assets/cd355293-ae4e-42e7-aace-1c3a49ef5738" />)
 
 ### Mode 2 – CPOL = 1, CPHA = 0
 
-![SPI Mode 2 Simulation](https://private-user-images.githubusercontent.com/184912119/643737653-cf59ca91-5eac-49c6-ab5e-b5f5610cb412.png?jwt=eyJ0eXAiOiJKV1QiLCJhdWQiOiJyYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5NSIsImV4cCI6MTc5ODA3NTU1MSwibmJmIjoxNzk4MDc1MjUxLCJwYXRoIjoiLzE4NDkxMjExOS82NDM3NzY1My1jZjU5Y2E5MS01ZWFjLTQ5YzYtYWI1ZS1iNWY1NjEwY2I0MTIucG5nIn0)
+![SPI Mode 2 Simulation](<img width="1857" height="924" alt="image" src="https://github.com/user-attachments/assets/cf59ca91-5eac-49c6-ab5e-b5f5610cb412" />)
 
 ### Mode 3 – CPOL = 1, CPHA = 1
 
-![SPI Mode 3 Simulation](https://private-user-images.githubusercontent.com/184912119/643738065-6378cfd9-78ce-46d8-9829-ccaad0f9fe5e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJnaXRodWIiLCJhdWQiOiJyYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5NSIsImV4cCI6MTc5ODA3NTU1MSwibmJmIjoxNzk4MDc1MjUxLCJwYXRoIjoiLzE4NDkxMjExOS82NDM3ODA2NS02Mzc4Y2ZkOS03OGNlLTQ2ZDgtOTgyOS1jY2FhZDBmOWVmNWUucG5nIn0)
+![SPI Mode 3 Simulation](<img width="1828" height="925" alt="image" src="https://github.com/user-attachments/assets/6378cfd9-78ce-46d8-9829-ccaad0f9fe5e" />
+)
 
 ---
 
@@ -297,8 +298,3 @@ This project is developed collaboratively by:
 - [**Badavathu Pooja Naik**](https://github.com/Pooja-Naik7799)
 
 Thanks to everyone for their contributions to this project! ❤️
-
-<img width="1840" height="1012" alt="Screenshot 2026-08-31 235019" src="https://github.com/user-attachments/assets/ff4f1ebe-33b2-4275-9907-e8ab79812ecc" />
-<img width="1814" height="914" alt="image" src="https://github.com/user-attachments/assets/cd355293-ae4e-42e7-aace-1c3a49ef5738" />
-<img width="1857" height="924" alt="image" src="https://github.com/user-attachments/assets/cf59ca91-5eac-49c6-ab5e-b5f5610cb412" />
-<img width="1828" height="925" alt="image" src="https://github.com/user-attachments/assets/6378cfd9-78ce-46d8-9829-ccaad0f9fe5e" />
