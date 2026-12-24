@@ -289,12 +289,12 @@ The following screenshots show the simulation and waveform observations for the 
 
 This project is developed collaboratively by:
 
-- [**Arunima Chakraborty**](https://github.com/Arunima2304)
-- [**Asmita Bhattacharya**](https://github.com/andromeda_006)
-- [**Ddristi Biswas**](https://github.com/ddristi)
-- [**Disha Sharma**](https://github.com/disha-1004)
-- [**Arushi Amit Shesh**](https://github.com/)
-- [**Dalai Ramya**](https://github.com/Ramya-428)
-- [**Badavathu Pooja Naik**](https://github.com/Pooja-Naik7799)
+* **[Arunima Chakraborty](https://github.com/Arunima2304)**
+* **[Asmita Bhattacharya](https://github.com/andromeda_006)**
+* **[Ddristi Biswas](https://github.com/ddristi)**
+* **[Disha Sharma](https://github.com/disha-1004)**
+* **[Arushi Amit Shesh](https://github.com/)**
+* **[Dalai Ramya](https://github.com/Ramya-428)**
+* **[Badavathu Pooja Naik](https://github.com/Pooja-Naik7799)**
 
 Thanks to everyone for their contributions to this project! ❤️
