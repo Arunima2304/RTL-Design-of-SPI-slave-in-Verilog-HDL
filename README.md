@@ -268,20 +268,20 @@ The following screenshots show the simulation and waveform observations for the 
 
 ### Mode 0 – CPOL = 0, CPHA = 0
 
-![SPI Mode 0 Simulation](<img width="1840" height="1012" alt="Screenshot 2026-08-31 235019" src="https://github.com/user-attachments/assets/ff4f1ebe-33b2-4275-9907-e8ab79812ecc" />)
+<img width="1840" height="1012" alt="Screenshot 2026-08-31 235019" src="https://github.com/user-attachments/assets/ff4f1ebe-33b2-4275-9907-e8ab79812ecc" />
 
 ### Mode 1 – CPOL = 0, CPHA = 1
 
-![SPI Mode 1 Simulation](<img width="1814" height="914" alt="image" src="https://github.com/user-attachments/assets/cd355293-ae4e-42e7-aace-1c3a49ef5738" />)
+<img width="1814" height="914" alt="image" src="https://github.com/user-attachments/assets/cd355293-ae4e-42e7-aace-1c3a49ef5738" />
 
 ### Mode 2 – CPOL = 1, CPHA = 0
 
-![SPI Mode 2 Simulation](<img width="1857" height="924" alt="image" src="https://github.com/user-attachments/assets/cf59ca91-5eac-49c6-ab5e-b5f5610cb412" />)
+<img width="1857" height="924" alt="image" src="https://github.com/user-attachments/assets/cf59ca91-5eac-49c6-ab5e-b5f5610cb412" />
 
 ### Mode 3 – CPOL = 1, CPHA = 1
 
-![SPI Mode 3 Simulation](<img width="1828" height="925" alt="image" src="https://github.com/user-attachments/assets/6378cfd9-78ce-46d8-9829-ccaad0f9fe5e" />
-)
+<img width="1828" height="925" alt="image" src="https://github.com/user-attachments/assets/6378cfd9-78ce-46d8-9829-ccaad0f9fe5e" />
+
 
 ---
 
